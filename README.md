@@ -6,7 +6,7 @@ This portfolio showcases my profile, skills, projects, and work as a Computer Sc
 
 ## 🚀 Live Demo
 
-Explore my portfolio: [Visit My Portfolio](https://bantikumar070.github.io/)
+Explore my portfolio: [Visit My Portfolio](https://bantikumar070.github.io/potfolio_banti/)
 
 ## ✨ Features
 
